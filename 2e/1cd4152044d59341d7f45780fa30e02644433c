@@ -1,0 +1,28 @@
+test/lib/pgmq/connection_test.rb
+  s_acd85f2014a13a::t_1e854deacc1e75 716-718,722-726,730
+  s_acd85f2014a13a::t_cb3a4428fece8a 750-771,774-790
+  s_acd85f2014a13a::t_4020ecb7161630 706-715,719-721,727-729,731-749,772-773,791-813
+README.md
+  s_acd85f2014a13a::t_42f75db216daf7 330-335
+  s_acd85f2014a13a::t_6e39c29e955263 995-998
+CHANGELOG.md
+  s_acd85f2014a13a::t_1317d91c2206e5 3-15
+test/lib/pgmq/transaction_test.rb
+  s_acd85f2014a13a::t_8ab60aa02ed37e 321-400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "2e1cd4152044d59341d7f45780fa30e02644433c",
+  "prompts": {},
+  "sessions": {
+    "s_acd85f2014a13a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "16838ed9-9edf-46ff-ad35-d7e03c94fa1a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "mhenrixon <mikael@mhenrixon.com>"
+    }
+  }
+}
